@@ -4,10 +4,10 @@ This is a list of kingdoms in Victorian Kings. As of version 1.0.1, the mod adds
 
 | Name | Empire | Alternative Names | Capital | ID |
 | --- | --- | --- | --- | --- |
-| Prussia | Germany | | Berlin | `k_prussia` |
-| Württemberg | Germany | | Württemberg | `k_wurttemberg` |
-| Hanover | Germany | | Hannover | `k_hanover` |
-| Belgium | Germany | | Brabant | `k_belgium` |
+| Prussia | Germania | | Berlin | `k_prussia` |
+| Württemberg | Germania | | Württemberg | `k_wurttemberg` |
+| Hanover | Germania | | Hannover | `k_hanover` |
+| Belgium | Germania | | Brabant | `k_belgium` |
 | Travancore | Deccan Empire | | Venadu | `k_travancore` |
 | Galicia and Lodomeria | Austria | | Lviv | `k_lodomeria` |
 | Sikkim | Tibet | | Chungthang | `k_sikkim` |
