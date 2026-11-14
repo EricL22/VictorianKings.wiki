@@ -8,7 +8,7 @@ This is a list of kingdoms in Victorian Kings. As of version 1.0.1, the mod adds
 | Württemberg | Germany | | Württemberg | `k_wurttemberg` |
 | Hanover | Germany | | Hannover | `k_hanover` |
 | Belgium | Germany | | Brabant | `k_belgium` |
-| Travancore | Deccan | | Venadu | `k_travancore` |
+| Travancore | Deccan Empire | | Venadu | `k_travancore` |
 | Galicia and Lodomeria | Austria | | Lviv | `k_lodomeria` |
 | Sikkim | Tibet | | Chungthang | `k_sikkim` |
 | Spain | Hispania | | Madrid | `k_spain` |
@@ -17,19 +17,19 @@ This is a list of kingdoms in Victorian Kings. As of version 1.0.1, the mod adds
 
 ## Titular and creatable kingdoms
 
-| Name | Capital | ID |
-| --- | --- | --- |
-| Westphalia | Kassel | `k_westfalia` |
-| East India Company | Saptagrama | `k_british_east_indies` |
-| Hyderabad | Kalyani | `k_hyderabad` |
-| Oudh | Lakhnau | `k_oudh` |
-| Jaipur | Vairata | `k_jaipur` |
-| Jaisalmer | Ludrava | `k_jaisalmer` |
-| Romania | Ialomita | `k_romania` |
-| Sokoto | Sokoto | `k_sokoto` |
-| Gwalior | Gwalior | `k_gwalior` |
-| Champasak | Prea Vihear | `k_champasak` |
-| Dutch East Indies | Sunda | `k_dutch_east_indies` |
-| Banjar | Banjar | `k_banjar` |
-| Liberia | Bassa | `k_liberia` |
-| Taiping Heavenly Kingdom | Jiangning | `k_taiping` |
+| Name | Empire | Capital | ID |
+| --- | --- | --- | --- |
+| Westphalia | | Kassel | `k_westfalia` |
+| East India Company | Britannia | Saptagrama | `k_british_east_indies` |
+| Hyderabad | | Kalyani | `k_hyderabad` |
+| Oudh | | Lakhnau | `k_oudh` |
+| Jaipur | | Vairata | `k_jaipur` |
+| Jaisalmer | | Ludrava | `k_jaisalmer` |
+| Romania | Carpathia | Ialomita | `k_romania` |
+| Sokoto | | Sokoto | `k_sokoto` |
+| Gwalior | | Gwalior | `k_gwalior` |
+| Champasak | Kambuja | Prea Vihear | `k_champasak` |
+| Dutch East Indies | | Sunda | `k_dutch_east_indies` |
+| Banjar | | Banjar | `k_banjar` |
+| Liberia | | Bassa | `k_liberia` |
+| Taiping Heavenly Kingdom | | Jiangning | `k_taiping` |
