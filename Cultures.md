@@ -8,11 +8,7 @@
     <th>Traditions</th>
     <th>Language</th>
     <th>Martial Custom</th>
-    <th>Architecture</th>
-    <th>Fashion</th>
-    <th>Coat of Arms</th>
-    <th>Military Equipment</th>
-    <th>Culture Head</th>
+    <th>GFX</th>
   </tr>
   <tr>
     <th>African Diaspora</th>
@@ -21,11 +17,7 @@
     <td><ul><li>Charitable</li><li>Chivalry</li><li>Castle Keepers</li><li>Music Theory</li></ul></td>
     <td>Anglic</td>
     <td>Men Only</td>
-    <td>Continental European</td>
-    <td>Continental European</td>
-    <td>English</td>
-    <td>Continental European</td>
-    <td>Counties</td>
+    <td>Continental European; English (CoA)</td>
   </tr>
   <tr>
     <th>Chinese</th>
@@ -34,11 +26,7 @@
     <td><ul><li>Highland Warriors</li><li>Agrarian</li><li>Horse Lords</li><li>Horse Breeders</li><li>Mystical Ancestors</li><li>Court Eunuchs</li><li>Philosopher Culture</li><li>(AUH) Art of War</li></ul></td>
     <td>Chinese</td>
     <td>Men Only</td>
-    <td>Indian</td>
-    <td>Mongolian</td>
-    <td>Mongolian</td>
-    <td>Mongolian</td>
-    <td>Counties</td>
+    <td>Mongolian; Indian (buildings)</td>
   </tr>
   <tr>
     <th rowspan="2">Tai</th>
@@ -47,11 +35,7 @@
     <td><ul><li>Jungle Warriors</li><li>Fervent Temple Builders</li><li>Festivities</li><li>Religion Blending</li></ul></td>
     <td>Tai</td>
     <td>Men Only</td>
-    <td>Southeast Asian</td>
-    <td>Tai</td>
-    <td>Chinese</td>
-    <td>Southeast Asian</td>
-    <td>Counties</td>
+    <td>Southeast Asian; Tai (clothing); Chinese (CoA)</td>
   </tr>
   <tr>
     <td>Shan</td>
@@ -59,11 +43,7 @@
     <td><ul><li>Jungle Warriors</li><li>Fervent Temple Builders</li><li>Festivities</li><li>Religion Blending</li></ul></td>
     <td>Tai</td>
     <td>Men Only</td>
-    <td>Southeast Asian</td>
-    <td>Tai</td>
-    <td>Chinese</td>
-    <td>Southeast Asian</td>
-    <td>Counties</td>
+    <td>Southeast Asian; Tai (clothing); Chinese (CoA)</td>
   </tr>
   <tr>
     <th>Tungusic</th>
@@ -72,11 +52,7 @@
     <td><ul><li>Hunters</li><li>Forest Folk</li><li>Forest Fighters</li></ul></td>
     <td>Tungusic</td>
     <td>Men Only</td>
-    <td>Eurasian Steppe</td>
-    <td>Mongolian</td>
-    <td>Mongolian</td>
-    <td>Mongolian</td>
-    <td>Counties</td>
+    <td>Mongolian; Eurasian Steppe (buildings)</td>
   </tr>
   <tr>
     <th>West Germanic</th>
@@ -85,10 +61,6 @@
     <td><ul><li>Hereditary Hierarchy</li><li>Chivalry</li><li>Castle Keepers</li><li>Longbow Competitions</li></ul></td>
     <td>Anglic</td>
     <td>Men Only</td>
-    <td>Continental European</td>
-    <td>Continental European</td>
-    <td>English</td>
-    <td>Continental European</td>
-    <td>Counties</td>
+    <td>Continental European; English (CoA)</td>
   </tr>
 </table>
