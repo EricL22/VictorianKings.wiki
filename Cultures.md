@@ -31,7 +31,7 @@
     <th>Chinese</th>
     <td>Manchu</td>
     <td>Courtly</td>
-    <td><ul><li>Highland Warriors</li><li>Agrarian</li><li>Horse Lords</li><li>Horse Breeder</li><li>Mystical Ancestors</li><li>Court Eunuchs</li><li>Philosopher Culture</li><li>(AUH) Art of War</li></ul></td>
+    <td><ul><li>Highland Warriors</li><li>Agrarian</li><li>Horse Lords</li><li>Horse Breeders</li><li>Mystical Ancestors</li><li>Court Eunuchs</li><li>Philosopher Culture</li><li>(AUH) Art of War</li></ul></td>
     <td>Chinese</td>
     <td>Men Only</td>
     <td>Indian</td>
