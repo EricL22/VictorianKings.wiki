@@ -20,4 +20,4 @@ Welcome to the Victorian Kings wiki! This developer-written wiki will serve as a
 ### Technical
 
 * [Getting Started](Setup-Guide)
-* [Technical Documentation](Code-Docs)
+* [Technical Documentation](Code-Documentation)
