@@ -15,7 +15,7 @@
     <th>Culture Head</th>
   </tr>
   <tr>
-    <td align="center">African Diaspora</td>
+    <th>African Diaspora</th>
     <td>Afro-American</td>
     <td>Communal</td>
     <td><ul><li>Charitable</li><li>Chivalry</li><li>Castle Keepers</li><li>Music Theory</li></ul></td>
@@ -28,7 +28,7 @@
     <td>Counties</td>
   </tr>
   <tr>
-    <td align="center">Chinese</td>
+    <th>Chinese</th>
     <td>Manchu</td>
     <td>Courtly</td>
     <td><ul><li>Highland Warriors</li><li>Agrarian</li><li>Horse Lords</li><li>Horse Breeder</li><li>Mystical Ancestors</li><li>Court Eunuchs</li><li>Philosopher Culture</li><li>(AUH) Art of War</li></ul></td>
@@ -41,7 +41,7 @@
     <td>Counties</td>
   </tr>
   <tr>
-    <td rowspan="2" align="center">Tai</td>
+    <th rowspan="2">Tai</th>
     <td>Lao</td>
     <td>Courtly</td>
     <td><ul><li>Jungle Warriors</li><li>Fervent Temple Builders</li><li>Festivities</li><li>Religion Blending</li></ul></td>
@@ -54,7 +54,7 @@
     <td>Counties</td>
   </tr>
   <tr>
-    <td align="center">Shan</td>
+    <th>Shan</th>
     <td>Courtly</td>
     <td><ul><li>Jungle Warriors</li><li>Fervent Temple Builders</li><li>Festivities</li><li>Religion Blending</li></ul></td>
     <td>Tai</td>
@@ -66,7 +66,7 @@
     <td>Counties</td>
   </tr>
   <tr>
-    <td align="center">Tungusic</td>
+    <th>Tungusic</th>
     <td>Evenk</td>
     <td>Communal</td>
     <td><ul><li>Hunters</li><li>Forest Folk</li><li>Forest Fighters</li></ul></td>
@@ -79,7 +79,7 @@
     <td>Counties</td>
   </tr>
   <tr>
-    <td align="center">West Germanic</td>
+    <th>West Germanic</th>
     <td>American</td>
     <td>Bureaucratic</td>
     <td><ul><li>Hereditary Hierarchy</li><li>Chivalry</li><li>Castle Keepers</li><li>Longbow Competitions</li></ul></td>
