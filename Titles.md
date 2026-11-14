@@ -14,5 +14,5 @@ The mod uses the Personal Union mechanic solely to model the historical successi
 The following personal unions are defined in code:
 | Senior Partner | Junior Partner | Bookmarks | Creation |
 | :---: | :---: | :---: | :---: |
-| United Kingdom | Kingdom of Hanover | 1836, 1861 | Congress of Vienna |
+| United Kingdom | Kingdom of Hanover | 1836 | Congress of Vienna |
 | Kingdom of the Netherlands | Duchy of Luxembourg | 1836, 1861 | - |
