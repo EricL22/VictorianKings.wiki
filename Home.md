@@ -1,4 +1,4 @@
-Welcome to the Victorian Kings wiki! This developer-written wiki will serve as a user-oriented knowledge base for all the new features and mechanics added by the mod, recreating the world of the 19th century.
+Welcome to the Victorian Kings wiki! This developer-written wiki will serve as a comprehensive user-oriented knowledge base for all the new features and mechanics added by the mod, recreating the world of the 19th century.
 
 ### The World
 
