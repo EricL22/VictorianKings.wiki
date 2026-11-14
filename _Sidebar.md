@@ -5,5 +5,6 @@
     * [List of empires](List-of-empires)
   * [[Cultures]]
   * [[Religions]]
+  * [[Bookmarks]]
 * **Gameplay**
 * **Technical**
