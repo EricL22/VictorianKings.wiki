@@ -7,4 +7,5 @@
   * [[Religions]]
   * [[Bookmarks]]
 * **Gameplay**
+  * [[Decisions]]
 * **Technical**
