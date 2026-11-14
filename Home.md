@@ -4,20 +4,20 @@ Welcome to the Victorian Kings wiki! This developer-written wiki will serve as a
 
 ### The World
 
-* [Titles](titles)
-* [Cultures](cultures)
-* [Religions](religions)
-* [Dynasties](dynasties)
-* [Bookmarks](bookmarks)
+* [Titles](Titles)
+* [Cultures](Cultures)
+* [Religions](Religions)
+* [Dynasties](Dynasties)
+* [Bookmarks](Bookmarks)
 
 ### Gameplay
 
-* [Decisions](decisions)
-* [Events](events)
-* [Innovations](innovations)
-* [Governments](governments)
+* [Decisions](Decisions)
+* [Events](Events)
+* [Innovations](Innovations)
+* [Governments](Governments)
 
 ### Technical
 
-* [Getting Started](setup-guide)
-* [Technical Documentation](code-docs)
+* [Getting Started](Setup-Guide)
+* [Technical Documentation](Code-Docs)
