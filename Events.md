@@ -11,7 +11,7 @@ These flavor events are not specific to any particular country.
 These flavor events relate to particular countries. Some of them are triggered by country-unique decisions.
 ### United Kingdom
 #### Southeast Asia event chain
-| Name | Trigger | Immediate Effects | Options | ID |
+| Name/Desc | Trigger | Immediate Effects | Options | ID |
 | --- | --- | --- | --- | --- |
 | **End of the British Occupation**<br>*With the victory of the Sixth Coalition in Europe, the throne of the Netherlands has been restored, and the British are handing the colony of the East Indies back to the Dutch government.* | is the Dutch East Indies<br>Napoleon loses the Coalition War | *none visible* | **And the Dutch are here to stay!**<ul><li>All English governors of the East Indies are replaced by Dutch governors</li><li>triggers event `vk_british.2` for the UK</li></ul> | `vk_british.1` |
 | **End of the British Occupation**<br>*With the victory of the Sixth Coalition in Europe, the throne of the Netherlands has been restored, and [COLONYNAME] has returned to their control. A slew of fresh administrators joins my court, ready for their next assignment.* | from `vk_british.1` | all former English governors become your courtiers | **How swell!**<ul><li>*no effects*</li></ul> | `vk_british.2` |
