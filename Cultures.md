@@ -54,7 +54,7 @@
     <td>Counties</td>
   </tr>
   <tr>
-    <th>Shan</th>
+    <td>Shan</td>
     <td>Courtly</td>
     <td><ul><li>Jungle Warriors</li><li>Fervent Temple Builders</li><li>Festivities</li><li>Religion Blending</li></ul></td>
     <td>Tai</td>
