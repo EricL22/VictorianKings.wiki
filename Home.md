@@ -1,7 +1,5 @@
 Welcome to the Victorian Kings wiki! This developer-written wiki will serve as a user-oriented knowledge base for all the new features and mechanics added by the mod, recreating the world of the 19th century.
 
----
-
 ### The World
 
 * [Titles](Titles)
@@ -20,4 +18,4 @@ Welcome to the Victorian Kings wiki! This developer-written wiki will serve as a
 ### Technical
 
 * [Getting Started](Setup-Guide)
-* [Technical Documentation](Code-Documentation)
+* [Code Documentation](Code-Documentation)
