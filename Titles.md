@@ -1,9 +1,9 @@
 Victorian Kings expands the map and adds several new titles throughout the world. See the following for lists of new titles added, organized by rank:
 
-* [Counties](Titles/List-of-counties)
-* [Duchies](Titles/List-of-duchies)
-* [Kingdoms](Titles/List-of-kingdoms)
-* [Empires](Titles/List-of-empires)
+* [Counties](List-of-counties)
+* [Duchies](List-of-duchies)
+* [Kingdoms](List-of-kingdoms)
+* [Empires](List-of-empires)
 
 ## Personal Union
 
