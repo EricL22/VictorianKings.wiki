@@ -8,4 +8,5 @@
   * [[Bookmarks]]
 * **Gameplay**
   * [[Decisions]]
+  * [[Events]]
 * **Technical**
