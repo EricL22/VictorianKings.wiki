@@ -1,5 +1,5 @@
 Victorian Kings adds several decisions which may be classed as either country-unique or formable country.
-## Decisions unique to countries
+## Country-unique decisions
 These decisions may only be taken by those rulers who hold a specific title.
 ### United Kingdom
 * The Empire of India
