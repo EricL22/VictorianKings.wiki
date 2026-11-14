@@ -1,5 +1,5 @@
 * [[Home]]
-* **The World**
+* **World**
   * [[Titles]]
     * [List of kingdoms](List-of-kingdoms)
     * [List of empires](List-of-empires)
