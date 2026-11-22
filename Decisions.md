@@ -7,9 +7,9 @@ These decisions may only be taken by those rulers who hold a specific title.
 These decisions are able to create new titles, shift de jure lands under a title, or grant other specific bonuses relating to formable countries. They usually check for control over a specific geographical or de jure region rather than a single title.
 ### Unite the Two Sicilies
 
-**Key:** `unite_the_two_sicilies_decision`
-**Button:** Unite the Two Sicilies
-**Once only:** Yes
+**Key:** `unite_the_two_sicilies_decision`<br>
+**Button:** Unite the Two Sicilies<br>
+**Once only:** Yes<br>
 **Related events:** [The Two Sicilies](Formables-Events)
 
 > With the addition of the throne of Naples to my realm, I now control all of Southern Italy. It is time to declare the Kingdom of Two Sicilies, to reflect my greater territorial extent.
