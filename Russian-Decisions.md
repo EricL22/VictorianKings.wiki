@@ -1,8 +1,8 @@
 ### The Peking Convention
 
-**Key:** `peking_convention_decision`
-**Button:** Annex Outer Manchuria
-**Once only:** Yes
+**Key:** `peking_convention_decision`<br>
+**Button:** Annex Outer Manchuria<br>
+**Once only:** Yes<br>
 **Related events:** [The Convention of Peking](Events-Russian-Empire), and possibly [The Treaty of Tarbagatai](Russian-Events)
 
 > Since the Treaty of Nerchinsk (1689), the Russian Empire has recognized the Argun river and the Stanovoy mountains as the natural frontiers between Russia and China. In the mid 19th century the Russians would expand beyond this border to seize the vast lands between the Stanovoy Mountains and the Amur River. The Western Allies would later bring the Second Opium War to a conclusion by burning the Chinese Emperor's summer palaces, and entering Beijing. A cunning major general named Nikolay Ignatiev was able to convinced the Chinese that only Russian support would cause the allies to evacuate Peking. The price for this support was the Convention of Peking, which confirmed Muravyov's gains and, additionally, ceded territory between the Ussuri River and the Pacific to Russia. Thus, Russia had gained some 350,000 square miles of territory without firing a single shot.
