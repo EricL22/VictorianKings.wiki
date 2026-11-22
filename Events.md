@@ -46,9 +46,9 @@ These flavor events are not specific to any particular country.
 | *May our reign last a thousand years!* | You and every vassal with a colonial government switch to feudal government. The former overlord loses its colonial-overlord status. The Dutch East Indies title is destroyed if you hold it. |
 ## Country-unique events
 These flavor events relate to particular countries. Some of them are triggered by country-unique decisions.
-- [United Kingdom](Events-UK): the Dutch East Indies handback, the British Raj, the East India Company
-- [Russia](Events-Russia): the Convention of Peking and the Treaty of Tarbagatai
+- [United Kingdom](British-Events): the Dutch East Indies handback, the British Raj, the East India Company
+- [Russia](Russian-Events): the Convention of Peking and the Treaty of Tarbagatai
 ## Special events
 These flavor events may fire on multiple specific countries and usually pertain to international event chains. Some of them are triggered by formable country decisions.
-- [Napoleonic Wars](Events-Napoleonic-Wars): the Sixth Coalition and the Congress of Vienna
-- [Formables](Events-Formables): kingdom-forming events
+- [Napoleonic Wars](Napoleonic-Events): the Sixth Coalition and the Congress of Vienna
+- [Formables](Formables-Events): kingdom-forming events
