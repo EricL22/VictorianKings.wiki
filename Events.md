@@ -5,7 +5,7 @@ Note that in the lists below, where descriptions are dynamic only the default is
 These flavor events are not specific to any particular country.
 ### The Coronation of [Ruler]
 
-**Key:** `vk_flavor.1`
+**Key:** `vk_flavor.1`<br>
 **Shown to:** The holder of the senior crown in a personal union that has just broken, typically the British monarch.
 
 > The [former holder's title] is dead. / The former [title] has vacated the throne.
@@ -30,7 +30,7 @@ These flavor events are not specific to any particular country.
 
 ### End of the Colonial Administration
 
-**Key:** `vk_flavor.2`
+**Key:** `vk_flavor.2`<br>
 **Shown to:** An independent ruler who still has a colonial government.
 
 > With the newfound independence from [the former overlord], the [overlord's adjective] has been completely dismantled. I look on in pleasure as the last symbols of the old rule are removed, and I finally take my throne as legitimate ruler of the realm.
