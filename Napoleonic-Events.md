@@ -56,7 +56,7 @@ Also:
 - **Restored rulers:** Hesse, West Franconia, Brunswick, Modena and Parma return to their rightful rulers (Modena and Parma independent). Coburg becomes independent if it was a vassal.
 - **Sicily:** The King of Sicily gains a pressed claim on Naples.
 - **Destroyed titles:** the Confederation of the Rhine, the Duchy of Warsaw, Würzburg, Berg and the Kingdom of Westphalia.
-- **Dutch East Indies:** If its holder has a colonial government, [End of the British Occupation](Events-British-Empire) follows.
+- **Dutch East Indies:** If its holder has a colonial government, [End of the British Occupation](British-Events) follows.
 
 #### Options
 
