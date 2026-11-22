@@ -1,4 +1,4 @@
-Events that fire when a realm forms a new kingdom through a [formable decision](Formable-Decisions).
+Events that fire when a realm forms a new kingdom through a [formable decision](Decisions#formable-country-decisions).
 
 ---
 
@@ -9,7 +9,7 @@ Two events fire, one for the ruler who forms the kingdom and one for everyone el
 #### For the new king
 
 **Key:** `vk_formables.1`
-**Triggers:** You take [Unite the Two Sicilies](Formable-Decisions).
+**Triggers:** You take [Unite the Two Sicilies](Decisions#formable-country-decisions).
 
 > Now that I control all of southern Italy, I have declared myself to be King of Two Sicilies, the ruler of the South.
 
