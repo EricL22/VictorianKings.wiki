@@ -10,3 +10,4 @@
   * [[Decisions]]
   * [[Events]]
 * **Technical**
+  * [[Setup-Guide]]
