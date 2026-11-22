@@ -10,7 +10,7 @@ These decisions are able to create new titles, shift de jure lands under a title
 **Key:** `unite_the_two_sicilies_decision`
 **Button:** Unite the Two Sicilies
 **Once only:** Yes
-**Related events:** [The Two Sicilies](Formable-Events)
+**Related events:** [The Two Sicilies](Formables-Events)
 
 > With the addition of the throne of Naples to my realm, I now control all of Southern Italy. It is time to declare the Kingdom of Two Sicilies, to reflect my greater territorial extent.
 
@@ -28,5 +28,5 @@ These decisions are able to create new titles, shift de jure lands under a title
 - You have a massive amount of prestige.
 
 **Effects**
-- You receive [The Two Sicilies](Formable-Events): prestige, higher crown authority, the other Sicilian kingdoms are destroyed, and your primary title is renamed **Two Sicilies**.
+- You receive [The Two Sicilies](Formables-Events): prestige, higher crown authority, the other Sicilian kingdoms are destroyed, and your primary title is renamed **Two Sicilies**.
 - Every other player within diplomatic range is notified.
